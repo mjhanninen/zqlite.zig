@@ -42,6 +42,13 @@ This library is tested with SQLite3 3.53.0.
 zig fetch --save git+https://github.com/karlseguin/zqlite.zig#master
 ```
 
+> [!NOTE]
+> To track this particular Zig 0.17 compatability branch use this instead:
+>
+> ```bash
+> zig fetch --save git+https://github.com/mjhanninen/zqlite.zig#zig-0.17-compat
+> ```
+
 2) Link libc in your `build.zig`:
 
 ```zig
